@@ -1,6 +1,6 @@
 # Business Analytics Hub
 
-Plataforma interna de analytics criada para centralizar dashboards, regras de negócio, glossário e documentação de uma área operacional. Este repositório **não contém a plataforma nem dados reais**: reúne a arquitetura, imagens de um layout equivalente com **dados fictícios (valores em R$)** e exemplos genéricos de código e documentação.
+Plataforma interna de analytics criada para centralizar dashboards, regras de negócio, glossário e documentação de uma área operacional. Este repositório **não contém a plataforma, código nem dados reais**: reúne a linha de raciocínio, a arquitetura e imagens de um layout equivalente com **dados fictícios (valores em R$)**.
 
 > Todas as imagens foram geradas a partir de uma réplica com conteúdo inventado. Nomes de empresa, parceiros, pessoas, links internos e regras de negócio reais foram removidos.
 
@@ -46,13 +46,8 @@ O painel de exemplo está publicado em [cac-payback-dashboard](https://github.co
 ## Arquitetura de dados
 BigQuery (transformação em SQL) → Google Sheets (camada intermediária) → Google Apps Script (endpoints web) → interface HTML. Não havia acesso a uma API corporativa, então essa foi a solução com as ferramentas disponíveis. Detalhes em [docs/arquitetura.md](docs/arquitetura.md).
 
-## Exemplos de código e documentação
-| Arquivo | O que mostra |
-|---|---|
-| `sql/01_de_para_referencia.sql` | Uso de uma tabela de referência no lugar de de-paras repetidos |
-| `sql/02_consulta_detalhada_vs_agregada.sql` | Consulta detalhada x consultas agregadas por visualização |
-| `apps-script/endpoint_exemplo.gs` | Endpoint web que expõe uma aba como JSON, com cache |
-| `docs/modelos/documentacao-de-indicador.md` | Modelo de documentação de um indicador |
+## Documentação
+O repositório traz um [modelo de documentação de indicador](docs/modelos/documentacao-de-indicador.md), com checklist de revisão, e a descrição da [arquitetura](docs/arquitetura.md). Não há código da plataforma: o foco é a linha de raciocínio, as decisões e o resultado.
 
 ## Resultados
 - 4 dashboards disponibilizados, substituindo atualizações manuais de planilhas.

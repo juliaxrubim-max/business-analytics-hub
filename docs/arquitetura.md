@@ -1,10 +1,6 @@
 # Arquitetura de dados
 
-```
-BigQuery  →  Google Sheets  →  Apps Script (web app)  →  Interface HTML
-(SQL)        (camada           (endpoint JSON)            (cache + diagnóstico)
-             intermediária)
-```
+**BigQuery** (SQL) → **Google Sheets** (camada intermediária) → **Apps Script** (endpoints web) → **Interface HTML** (cache e diagnóstico)
 
 ## Camadas
 | Camada | Papel |
