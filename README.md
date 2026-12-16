@@ -1,5 +1,7 @@
 # Business Analytics Hub
 
+**Ferramentas:** ![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white) ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat&logo=googlebigquery&logoColor=white) ![Apps Script](https://img.shields.io/badge/Apps%20Script-4285F4?style=flat&logo=google&logoColor=white) ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=flat&logo=googlesheets&logoColor=white) ![HTML/JavaScript](https://img.shields.io/badge/HTML%2FJavaScript-F7DF1E?style=flat&logo=javascript&logoColor=white) ![IA: Claude](https://img.shields.io/badge/IA:%20Claude-D97757?style=flat&logo=anthropic&logoColor=white)
+
 Plataforma interna de analytics criada para centralizar dashboards, regras de negócio, glossário e documentação de uma área operacional. Este repositório **não contém a plataforma, código nem dados reais**: reúne a linha de raciocínio, a arquitetura e imagens de um layout equivalente com **dados fictícios (valores em R$)**.
 
 > Todas as imagens foram geradas a partir de uma réplica com conteúdo inventado. Nomes de empresa, parceiros, pessoas, links internos e regras de negócio reais foram removidos.
