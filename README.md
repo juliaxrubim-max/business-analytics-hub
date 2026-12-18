@@ -60,4 +60,4 @@ O repositório traz um [modelo de documentação de indicador](docs/modelos/docu
 ## Limitações e próximos passos
 - A plataforma estava em fase inicial e não permitia cache persistente. A necessidade foi registrada como melhoria. A ideia era armazenar os dados por um período compatível com a frequência de atualização das fontes (uma ou duas vezes por semana).
 - Python não estava disponível no ambiente. Toda a transformação foi feita em SQL.
-- Apoio de IA (Claude) na construção do código e na documentação. A definição das necessidades, a validação dos dados e a homologação das regras de negócio ficaram sob responsabilidade da autora.
+- Apoio de IA (Claude) na construção do código e na documentação. A definição das necessidades, a validação dos dados e das regras de negócio ficaram sob responsabilidade da autora.
